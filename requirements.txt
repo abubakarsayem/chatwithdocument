@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain_google_genai
+langchain-community
+langchain-core
+faiss-cpu
+pypdf
+docx2txt
+python-dotenv
+python-docx
+langchain-text-splitters
