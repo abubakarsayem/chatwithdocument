@@ -1,4 +1,4 @@
-## Gemini RAG Chat — Chat with Your Documents
+## Gemini RAG Chat - Chat with Your Documents
 A simple Retrieval-Augmented Generation (RAG) chatbot built with Streamlit that allows users to upload documents and ask questions about their content. The app uses Google Gemini models for responses and FAISS for semantic search over the document.
 
 ## Features
