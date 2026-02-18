@@ -21,8 +21,8 @@ A simple Retrieval-Augmented Generation (RAG) chatbot built with Streamlit that 
 - Gemini generates an answer using only that context.
 
 ## Tech Stack
-- Streamlit — Web interface.
-- LangChain — RAG pipeline.
-- Google Gemini API — LLM + Embeddings.
-- FAISS — Vector database.
-- PyPDF — PDF text extraction.
+- Streamlit - Web interface.
+- LangChain - RAG pipeline.
+- Google Gemini API - LLM + Embeddings.
+- FAISS - Vector database.
+- PyPDF - PDF text extraction.
